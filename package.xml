@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>imu_calib_ros</name>
+  <version>0.1.0</version>
+  <description>Stationary bias calibration node for ROS 2 IMU drivers.</description>
+  <maintainer email="hugo@splinternc.github.io">Hugo Moreau</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
